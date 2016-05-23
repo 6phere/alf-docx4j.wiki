@@ -1,10 +1,10 @@
-# Alfresco-Docx4j metadata exporter Wiki
+## Getting started
+
 Alfresco-Docx4j metadata exporter is an Alfresco module that allows us to export metadata of a node into a docx or xlsx document, using a template.  
 This module is composed by two different amp packages:  
 * **alf-docx4j-repo-amp**. Contains an action and a webscript endpoint to expose the core logic. Repo module can be deployed alone, it's not needed deploy share module.
 * **alf-docx4j-share-amp**. Contains an action link for documents in Share.
 
-## Getting started
 ### Run the system
 The project has been built using [Alfresco SDK 2.2.0](http://docs.alfresco.com/5.1/concepts/alfresco-sdk-intro.html) maven archetype.  
 To run the system, clone the repository and run this command locally  
